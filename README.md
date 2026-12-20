@@ -268,5 +268,5 @@ Run the same check locally with `tools/ci-check.sh settings` (or `guns`, `solo`,
 `campaign`); set `GODOT` to override the binary. Logs are in `.tools/ci/`.
 These checks cover import/script validation and gameplay; they do not produce
 exported release builds or verify Steam, rendering or multiplayer.
-To enforce merging only after checks pass, configure the four `Godot / …` checks
+To enforce merging only after checks pass, configure the four `E2E (…)` checks
 as required in the repository's branch rules after their first Actions run.
